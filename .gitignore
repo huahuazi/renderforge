@@ -1,0 +1,14 @@
+# 依赖
+node_modules/
+
+# 构建产物
+dist/
+*.tsbuildinfo
+.vite/
+
+# 本地运行产物
+app/output/
+.DS_Store
+
+# 日志
+*.log
